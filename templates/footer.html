@@ -1,0 +1,89 @@
+
+{% load static %}
+
+<footer class="footer-section">
+    <div class="container">
+
+        <div class="row gy-5">
+
+            <!-- Company -->
+            <div class="col-lg-5">
+
+                <a href="/" class="footer-logo">
+                    <img src="{% static 'images/Frame1.png' %}" alt="Children Books">
+                </a>
+
+                <p class="footer-desc">
+                    Crafting award-winning stories and vibrant illustrations that ignite young imaginations,
+                    build early empathy, and turn bedtime into a magical adventure.
+                </p>
+
+                <div class="footer-social">
+                    <a href="#"><img src="{% static 'icons/ri_facebook-fill.png' %}"> </a>
+                    <a href="#"><img src="{% static 'icons/mingcute_youtube-line.png' %}"> </a>
+                    <a href="#"><img src="{% static 'icons/akar-icons_behance-fill.png' %}"> </a>
+                    <a href="#"><img src="{% static 'icons/lets-icons_insta.png' %}"> </a>
+                    <a href="#"><img src="{% static 'icons/icon-park-outline_dribble.png' %}"> </a>
+                </div>
+
+            </div>
+
+            <!-- Links -->
+            <div class="col-lg-2 col-md-4">
+
+                <h6 class="footer-title">
+                    Quick Links
+                </h6>
+
+                <ul class="footer-links">
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="{% url 'childapp:faq' %}">FAQs</a></li>
+                </ul>
+
+            </div>
+
+            <!-- Links -->
+            <div class="col-lg-2 col-md-4">
+                <h6 class="footer-title">
+                    Company
+                </h6>
+                <ul class="footer-links">
+                    <li><a href="#">Authors</a></li>
+                    <li><a href="#">Books</a></li>
+                    <li><a href="#">Comics</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+
+            </div>
+
+            <!-- Links -->
+            <div class="col-lg-3 col-md-4">
+                <h6 class="footer-title">
+                    Support
+                </h6>
+                <ul class="footer-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>
+                2026. Children Books. All Rights Reserved
+            </span>
+            <div class="footer-bottom-links">
+                <a href="#">Terms</a>
+                <a href="#">Privacy</a>
+                <a href="#">Sitemap</a>
+                <a href="#">Support</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
